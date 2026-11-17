@@ -1,1 +1,1 @@
-geyser_limit = 35;
+geyser_limit = 30;

@@ -10,7 +10,7 @@ var ice_respawn = function()
 		trigger_zone = false;
 	}
 	time_source_stop(timer_ice_respawn);
+	instance_destroy();
 }
-
 timer_ice_respawn = time_source_create(time_source_game,2,time_source_units_seconds,ice_respawn,[],1);
 time_source_start(timer_ice_respawn);
