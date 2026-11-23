@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"glacial_tundra",
-    "path":"folders/Sprites/levels/glacial_tundra.yy",
+    "name":"geyser",
+    "path":"folders/Sprites/levels/glacial_tundra/geyser.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

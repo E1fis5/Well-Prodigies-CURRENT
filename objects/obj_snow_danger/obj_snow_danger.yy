@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_snow_placeholder",
-    "path":"sprites/spr_snow_placeholder/spr_snow_placeholder.yy",
+    "name":"spr_deep_snow",
+    "path":"sprites/spr_deep_snow/spr_deep_snow.yy",
   },
   "spriteMaskId":null,
   "visible":true,

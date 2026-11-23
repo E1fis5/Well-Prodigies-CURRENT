@@ -10,8 +10,8 @@
   "name":"obj_gt_geyser_wave",
   "overriddenProperties":[],
   "parent":{
-    "name":"glacial_tundra_stuff",
-    "path":"folders/Objects/specific_level_objects/glacial_tundra_stuff.yy",
+    "name":"geyser",
+    "path":"folders/Objects/specific_level_objects/glacial_tundra_stuff/geyser.yy",
   },
   "parentObjectId":null,
   "persistent":false,
