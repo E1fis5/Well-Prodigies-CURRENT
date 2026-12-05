@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"n_playtester_problems",
   "name":"n_playtester_problems",
   "parent":{
