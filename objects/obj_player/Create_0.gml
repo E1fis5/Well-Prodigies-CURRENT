@@ -594,13 +594,21 @@ if (walljumpdelay == 0)
 hsp =(input_check("right") - input_check("left")) * walksp
 
 //walljump
-if (onwall != 0)  && (input_check("jump")) and (!input_check("attack")) and (!bomb_active) and (!walljump_prohibit) and (!fall_damage_toggle)
+if (onwall != 0)  && (input_check("jump")) and (!input_check("attack")) and (!bomb_active) and (!walljump_prohibit) and (!fall_damage_toggle) and (breeze_walljumps < 2)
 {
 	//Scaling and Exceptions
 	if (!breeze_state_active)
 	{
 		vsp_wjump = walksp / -4 - 2.75 + 0.5;
 		hsp_wjump = 5;
+	}
+	else //Breeze Limit
+	{
+		breeze_walljumps += 1;
+		if (breeze_walljumps >= 2)
+		{;
+			audio_play_sound(snd_snowstruggle,7,false);
+		}
 	}
 	if (place_meeting(x,y,obj_snow_danger))
 	{
@@ -887,6 +895,11 @@ if (onground)
 	if (instance_exists(obj_dashJoost_counter)) and (dashJoost_speed_cancel) and (!instance_exists(obj_dashjoost_pause))
 	{
 		dashscore_end();
+	}
+	//Breeze
+	if (breeze_state_active)
+	{
+		breeze_walljumps = 0;
 	}
 }
 //Upcancels and Air functions
@@ -1848,6 +1861,7 @@ breeze_state = function()
 		{
 			time_source_start(breeze_dash_charge_up);
 			dash_distance = 500;
+			breeze_walljumps = 0;
 			breeze_dash_charge_activate = true;
 			if (!instance_exists(obj_breeze_charge_indicator))
 			{
@@ -1953,6 +1967,7 @@ breeze_state = function()
 		}
 		walksp = global.storedwalksp;
 		breeze_state_active = false;
+		breeze_walljumps = 0;
 		dash_prohibit = false;
 		vspJump += 3;
 		vspDJump += 3;

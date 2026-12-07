@@ -14,9 +14,9 @@ cd_lightning = function()
 		layer_set_visible("Effect_Screenshake_mega",1);
 		layer_set_visible("Effect_Lightning",1);
 		obj_player.image_blend = c_black;
-		obj_player.depth = -999;
+		obj_player.depth = -9997;
 		obj_collision_wall.image_blend = c_black;
-		obj_collision_wall.depth = -999;
+		obj_collision_wall.depth = -9996;
 		obj_collision_wall.image_alpha = 1;
 		instance_create_depth(-99,-99,-999,obj_hide_hud);
 		audio_play_sound(snd_escape_lightning,8,false);
@@ -24,7 +24,7 @@ cd_lightning = function()
 		time_source_start(timer_crumble_shake_disable);
 		if (instance_exists(obj_dashB_active_effect)) and (obj_dashB_active_effect.sprite_index = spr_dashB_perfect_hit)
 		{
-			obj_dashB_active_effect.depth = -1000;
+			obj_dashB_active_effect.depth = -9998;
 			obj_dashB_active_effect.image_blend = c_black;
 		}	
 }
@@ -84,6 +84,7 @@ var fake_timer_disable = function()
 	timer_fake_display_chance = 0;
 	timer_fake_display_active = false;
 	fake_timer = 0;
+	audio_stop_sound(snd_fake_clock);
 }
 timer_fake_duration = time_source_create(time_source_game,30,time_source_units_seconds,fake_timer_disable,[],1);
 //Doll Drains

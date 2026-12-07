@@ -199,6 +199,7 @@ if (instance_exists(obj_dashBoost_effect)) and (input_check_pressed("attack")) a
 		{
 			obj_escape_timer.cd_lightning();
 			time_source_reset(obj_escape_timer.timer_cave_crumble);
+			time_source_start(obj_escape_timer.timer_cave_crumble);
 		}
 		else
 		{

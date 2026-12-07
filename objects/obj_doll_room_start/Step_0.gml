@@ -1,8 +1,8 @@
 if (distance_to_object(target) >= 450)
 {
-	speed_value = 15;
+	speed_value = 25;
 }
 else
 {
-	speed_value = 10;
+	speed_value = 20;
 }

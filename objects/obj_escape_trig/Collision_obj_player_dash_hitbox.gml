@@ -9,11 +9,11 @@ if (!global.isActive)
 	layer_set_visible("Impact_Color",1);
 	time_source_start(timer_escape_impact_disable);
 	obj_player.image_blend = c_black;
-	obj_player.depth = -500;
+	obj_player.depth = -9998;
 	image_blend = c_black;
 	depth = -501
 	obj_collision_wall.image_blend = c_black;
-	obj_collision_wall.depth = -499;
+	obj_collision_wall.depth = -9997;
 	obj_collision_wall.image_alpha = 1;
 	instance_create_depth(-999,-999,-9999,obj_hide_hud);
 	if (!instance_exists(obj_escape_timer))
