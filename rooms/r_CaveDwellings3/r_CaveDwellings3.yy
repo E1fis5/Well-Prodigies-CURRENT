@@ -151,7 +151,7 @@
     {"$GMREffectLayer":"","%Name":"Effect_4","depth":-700,"effectEnabled":true,"effectType":"_filter_tintfilter","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Effect_4","properties":[
         {"name":"g_TintCol","type":1,"value":"#FFFFB2C4",},
       ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":true,"visible":true,},
-    {"$GMREffectLayer":"","%Name":"Effect_3","depth":-600,"effectEnabled":true,"effectType":"_filter_clouds","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Effect_3","properties":[
+    {"$GMREffectLayer":"","%Name":"Effect_Mist","depth":-600,"effectEnabled":true,"effectType":"_filter_clouds","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Effect_Mist","properties":[
         {"name":"g_CloudScale","type":0,"value":"22",},
         {"name":"g_CloudVelocity","type":0,"value":"-10",},
         {"name":"g_CloudVelocity","type":0,"value":"0",},

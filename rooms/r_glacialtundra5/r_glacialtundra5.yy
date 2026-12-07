@@ -182,7 +182,7 @@
         {"name":"g_ContrastIntensity","type":0,"value":"0.45",},
         {"name":"g_ContrastBrightness","type":0,"value":"0.75",},
       ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMREffectLayer":"","%Name":"Effect_1","depth":100,"effectEnabled":true,"effectType":"_effect_windblown_particles","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Effect_1","properties":[
+    {"$GMREffectLayer":"","%Name":"Effect_Snowfall","depth":100,"effectEnabled":true,"effectType":"_effect_windblown_particles","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Effect_Snowfall","properties":[
         {"name":"param_sprite","type":2,"value":"spr_snowballparticle",},
         {"name":"param_num_particles","type":0,"value":"30",},
         {"name":"param_particle_spawn_time","type":0,"value":"100",},
