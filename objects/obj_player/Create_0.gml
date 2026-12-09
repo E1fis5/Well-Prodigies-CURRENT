@@ -565,7 +565,7 @@ var dash_reset = function()
 		dash_cooldown_active = false;
 	}
 }
-timer_dash_cooldown = time_source_create(time_source_game,0.40,time_source_units_seconds,dash_reset,[],1);
+timer_dash_cooldown = time_source_create(time_source_game,28,time_source_units_frames,dash_reset,[],1);
 //Attack Cooldown
 var attack_reset = function()
 {
