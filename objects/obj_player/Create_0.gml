@@ -776,8 +776,8 @@ if (canJump-- > 0) and (input_check_pressed("jump")) and (!jump_activated)
 	instance_create_depth(x + 8,y + 25,401,obj_fall_effect_cloud1);
 	if (snow_jump_activate) and (vspJump < -3.50)
 	{
-		vspJump += 0.25;
-		vspDJump += 0.25;
+		vspJump += 0.15;
+		vspDJump += 0.15;
 		snow_jump_activate = false;
 	}
 }

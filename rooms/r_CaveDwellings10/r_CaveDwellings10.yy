@@ -152,6 +152,7 @@
     {"name":"inst_35BC3518","path":"rooms/r_CaveDwellings10/r_CaveDwellings10.yy",},
     {"name":"inst_3DF2EC73","path":"rooms/r_CaveDwellings10/r_CaveDwellings10.yy",},
     {"name":"inst_7222FFED","path":"rooms/r_CaveDwellings10/r_CaveDwellings10.yy",},
+    {"name":"inst_70F70051","path":"rooms/r_CaveDwellings10/r_CaveDwellings10.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -572,6 +573,7 @@
         {"$GMRInstance":"v4","%Name":"inst_775E9AA0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_775E9AA0","objectId":{"name":"obj_climbablecollision","path":"objects/obj_climbablecollision/obj_climbablecollision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":3.0,"x":2688.0,"y":800.0,},
         {"$GMRInstance":"v4","%Name":"inst_35BC3518","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_35BC3518","objectId":{"name":"obj_climbablecollision","path":"objects/obj_climbablecollision/obj_climbablecollision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":4.0,"x":1888.0,"y":608.0,},
         {"$GMRInstance":"v4","%Name":"inst_3DF2EC73","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3DF2EC73","objectId":{"name":"obj_climbablecollision","path":"objects/obj_climbablecollision/obj_climbablecollision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":6.0,"x":2112.0,"y":608.0,},
+        {"$GMRInstance":"v4","%Name":"inst_70F70051","colour":4289901234,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_70F70051","objectId":{"name":"obj_shopdoor","path":"objects/obj_shopdoor/obj_shopdoor.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.7,"scaleY":0.7,"x":794.0,"y":773.0,},
       ],"layers":[],"name":"Collisions","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":999,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":109,"SerialiseWidth":250,"TileCompressedData":[
           -44,-2147483648,48,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,

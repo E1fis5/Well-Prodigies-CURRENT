@@ -20,5 +20,5 @@ if (distance_to_object(obj_collectaura_hitbox) < 50)
 //Base collect aura
 if (instance_exists(obj_collectaura_hitbox)) and aura_pull
 {
-	move_towards_point(obj_collectaura_hitbox.x,obj_collectaura_hitbox.y, obj_player.walksp + 3);
+	move_towards_point(obj_collectaura_hitbox.x,obj_collectaura_hitbox.y, obj_player.walksp + 5);
 }
