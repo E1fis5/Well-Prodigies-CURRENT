@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":7.896,
+  "duration":7.8715873,
   "exportDir":"",
   "name":"snd_cave_crumble",
   "parent":{

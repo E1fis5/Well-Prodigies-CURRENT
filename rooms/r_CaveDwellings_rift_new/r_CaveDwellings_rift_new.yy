@@ -366,7 +366,13 @@
           268437099,268437098,268437097,268437096,268437095,-284,-2147483648,4,268437152,268437151,268437150,268437149,
           -3084,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_rift2","path":"tilesets/ts_rift2/ts_rift2.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"Tiles_1","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":157,"SerialiseWidth":294,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"Tiles_1","depth":500,"effectEnabled":true,"effectType":"_filter_distort","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[
+        {"name":"g_DistortScale","type":0,"value":"1",},
+        {"name":"g_DistortAmount","type":0,"value":"46",},
+        {"name":"g_DistortOffset","type":0,"value":"0",},
+        {"name":"g_DistortOffset","type":0,"value":"0",},
+        {"name":"g_DistortTexture","type":2,"value":"_filter_distort_smoothnoise",},
+      ],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":157,"SerialiseWidth":294,"TileCompressedData":[
           -194,47,4,65,67,67,68,-16,-2147483648,4,107,108,109,30,-270,47,4,81,83,83,84,-16,-2147483648,4,123,124,
           125,46,-270,47,4,97,99,99,100,-16,-2147483648,4,139,140,141,62,-270,47,4,113,115,115,116,-16,-2147483648,
           4,155,156,157,78,-270,47,5,129,66,67,68,0,-15,-2147483648,4,75,76,77,94,-270,47,5,145,82,83,84,0,-15,

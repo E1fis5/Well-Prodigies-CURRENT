@@ -73,4 +73,4 @@ global.dashscore_walksp = 0;
 global.dashscore_additive = 0;
 global.storedash_distance = 0;
 //Optimizations
-global.optimizations_enabled = true;
+global.optimizations_enabled = false;

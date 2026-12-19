@@ -134,6 +134,7 @@
     {"name":"inst_72246DFB","path":"rooms/r_CaveDwellings5_cave/r_CaveDwellings5_cave.yy",},
     {"name":"inst_634F6C20","path":"rooms/r_CaveDwellings5_cave/r_CaveDwellings5_cave.yy",},
     {"name":"inst_619FBB9","path":"rooms/r_CaveDwellings5_cave/r_CaveDwellings5_cave.yy",},
+    {"name":"inst_73E7BC51","path":"rooms/r_CaveDwellings5_cave/r_CaveDwellings5_cave.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -459,6 +460,7 @@
         {"$GMRInstance":"v4","%Name":"inst_534F4693","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_534F4693","objectId":{"name":"obj_applefood","path":"objects/obj_applefood/obj_applefood.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2816.0,"y":1536.0,},
         {"$GMRInstance":"v4","%Name":"inst_17F8411","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_17F8411","objectId":{"name":"obj_collect_big2","path":"objects/obj_collect_big2/obj_collect_big2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2870.0,"y":1507.0,},
         {"$GMRInstance":"v4","%Name":"inst_1BC3EAF5","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1BC3EAF5","objectId":{"name":"obj_carrotfood","path":"objects/obj_carrotfood/obj_carrotfood.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2866.0,"y":1568.0,},
+        {"$GMRInstance":"v4","%Name":"inst_73E7BC51","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_73E7BC51","objectId":{"name":"obj_fake_gem_spawn","path":"objects/obj_fake_gem_spawn/obj_fake_gem_spawn.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":640.0,"y":544.0,},
       ],"layers":[],"name":"Collectables","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":1500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":119,"SerialiseWidth":219,"TileCompressedData":[
           -4592,-2147483648,-2,0,-211,-2147483648,-2,0,2,-2147483648,0,-13261,-2147483648,16,2,3,2,3,2,3,2,3,2,

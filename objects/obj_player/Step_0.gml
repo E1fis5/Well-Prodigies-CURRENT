@@ -2,7 +2,6 @@ if (live_call())
 {
 	return live_result;
 }
-
 //Normal State
 stateNormal();
 
@@ -17,7 +16,6 @@ state_Bomb();
 
 //Mindsplit
 mindsplit_transition_state();
-
 //Land
 land_state();
 breeze_state();
