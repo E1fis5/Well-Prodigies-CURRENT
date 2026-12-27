@@ -2,7 +2,7 @@ if (!geyser_touch)
 {
 	obj_player.grv = -1;
 	geyser_touch = true;
-	if (input_check("up"))
+	if (input_check("up")) or (global.huge_geyser_wave)
 	{
 		time_source_start(obj_player.timer_upcancel_fallbuild);
 	}

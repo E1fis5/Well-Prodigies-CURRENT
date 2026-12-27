@@ -9,8 +9,8 @@
   "name":"obj_damage_effect1",
   "overriddenProperties":[],
   "parent":{
-    "name":"dash_boost",
-    "path":"folders/Objects/effects/dash_boost.yy",
+    "name":"effects",
+    "path":"folders/Objects/effects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

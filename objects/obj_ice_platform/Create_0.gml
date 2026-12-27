@@ -38,7 +38,7 @@ ice_destroy = function()
 		obj_player.grv = 0.2;
 		obj_player.canJump = 0;
 	}
-	inst2 = instance_create_depth(x,y,depth + 10,obj_ice_platform_place_reserve)
+	inst2 = instance_create_depth(x,y,depth + 10,obj_ice_platform_place_reserve);
 	inst2.image_xscale = image_xscale;
 	inst2.image_yscale = image_yscale;
 }

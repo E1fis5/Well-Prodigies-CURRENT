@@ -247,6 +247,8 @@ dashscore_end = function()
 {
 		obj_dashJoost_counter.sprite_index = spr_dashscore_end;
 		walksp -= global.dashscore_additive;
+		walksp -= dBoost_stacking_speed;
+		dBoost_stacking_speed = 0;
 		if (global.dash_amount >= 8)
 		{
 			audio_play_sound(snd_dashscore_end,7,false);
@@ -266,6 +268,7 @@ dashscore_end = function()
 		dshscore_sound_pitch = 1;
 		obj_dashJoost_counter.dashCounter_shake_warnin = false;	
 }
+dBoost_stacking_speed = 0;
 //Debug
 global.debug_active = false;
 global.collisions_enabled = true;

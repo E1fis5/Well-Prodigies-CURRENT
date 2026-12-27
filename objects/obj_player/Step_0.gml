@@ -192,6 +192,7 @@ if (instance_exists(obj_dashBoost_effect)) and (input_check_pressed("attack")) a
 		audio_play_sound(snd_dBoost_start,6,false,1,0,1.3);
 		time_source_start(timer_aftereffect_creation_quick);
 		walksp += 0.45;
+		dBoost_stacking_speed += 0.05;
 		dash_distance += 15;
 		if (instance_exists(obj_escape_timer)) and (global.outside)
 		{
@@ -211,6 +212,7 @@ if (instance_exists(obj_dashBoost_effect)) and (input_check_pressed("attack")) a
 		instance_create_depth(-999,-999,-9998,obj_dBoost_activate_flash);
 	}
 	walksp += 0.65;
+	dBoost_stacking_speed += 0.05;
 	dash_distance += 45;
 	time_source_start(timer_dBoost_deactivate);
 	dashBoost_fail = false;

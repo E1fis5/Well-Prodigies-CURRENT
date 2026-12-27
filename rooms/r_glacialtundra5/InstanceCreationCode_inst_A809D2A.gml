@@ -1,2 +1,2 @@
 image_xscale = 3;
-geyser_limit = 60;
+geyser_limit = 70;
