@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+*.gml text = eol=lf
+*.yy text = eol=lf
+*.yyp text eol=lf
+*.json text eol=lf
+*.yy linguist-generated=true
